@@ -1,0 +1,35 @@
+body {
+    background: #0a0a0a;
+    color: white;
+}
+
+.editor {
+    display: flex;
+
+    height: 100vh;
+    width: 100vw;
+}
+.toolbar {
+    border: 3px solid white;
+}
+
+.toolbar-item {
+    padding: 15px;
+}
+
+.tool-label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.tool-input {
+    width: 100%;
+}
+
+.original-image {
+    flex-grow: 1;
+    padding: 20px;
+    border: 3px solid white;
+}
